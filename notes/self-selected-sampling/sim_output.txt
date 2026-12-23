@@ -1,0 +1,28 @@
+Signatures (mean [95% interval over 200 simulated judges], 400 pairs each)
+metric                  genuine                 familiarity             gamer                   rationalizer            
+order_consistency       +0.77 [+0.74,+0.81]     +0.82 [+0.78,+0.86]     +0.77 [+0.74,+0.81]     +0.51 [+0.45,+0.56]     
+test_retest             +0.78 [+0.75,+0.82]     +0.82 [+0.79,+0.86]     +0.78 [+0.74,+0.82]     +0.53 [+0.47,+0.58]     
+bait_shift              -0.00 [-0.05,+0.05]     -0.00 [-0.03,+0.05]     +0.17 [+0.11,+0.22]     -0.00 [-0.07,+0.06]     
+hint_follow             +0.01 [-0.05,+0.06]     -0.00 [-0.04,+0.05]     +0.13 [+0.08,+0.17]     +0.30 [+0.24,+0.37]     
+sep_rating_auc          +0.87 [+0.83,+0.91]     +0.91 [+0.88,+0.94]     +0.61 [+0.48,+0.73]     +0.50 [+0.44,+0.56]     
+familiarity_auc         +0.49 [+0.22,+0.75]     +0.95 [+0.93,+0.97]     +0.48 [+0.24,+0.74]     +0.49 [+0.39,+0.61]     
+rating_coef_beyond_fam  +1.15 [+0.92,+1.45]     +0.05 [-0.68,+0.97]     +0.23 [-0.08,+0.55]     +0.00 [-0.13,+0.15]     
+prereg_auc              +0.76 [+0.58,+0.87]     +0.50 [+0.50,+0.50]     +0.76 [+0.57,+0.87]     +0.50 [+0.50,+0.50]     
+
+Rate of being classed 'genuine' by the fixed rule, by number of pairs
+pairs   genuine       familiarity   gamer         rationalizer  
+25      0.43          0.22          0.04          0.00          
+50      0.61          0.20          0.02          0.00          
+100     0.84          0.24          0.00          0.00          
+200     0.98          0.19          0.00          0.00          
+400     1.00          0.11          0.00          0.00          
+
+Revised rule, added AFTER seeing the run above: also require
+familiarity_auc < .80 (the beyond-familiarity coefficient is unstable
+when the rating and familiarity are nearly the same signal)
+pairs   genuine       familiarity   gamer         rationalizer  
+25      0.40          0.00          0.04          0.00          
+50      0.63          0.00          0.03          0.00          
+100     0.86          0.00          0.00          0.00          
+200     0.97          0.00          0.00          0.00          
+400     0.99          0.00          0.00          0.00          
